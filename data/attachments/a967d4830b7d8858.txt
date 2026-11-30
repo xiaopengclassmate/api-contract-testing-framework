@@ -1,0 +1,5 @@
+POST http://127.0.0.1:44069/api/v1/orders/521c2cae-eaf8-42a7-afe0-c659951e9c80/pay
+status: 504
+elapsed: 11 ms
+
+{"detail":"Payment gateway timeout"}

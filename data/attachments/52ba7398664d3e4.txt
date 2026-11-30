@@ -1,0 +1,5 @@
+POST http://127.0.0.1:44069/api/v1/orders/807a61ac-5dc9-4d2e-9398-5c393c34d973/cancel
+status: 409
+elapsed: 6 ms
+
+{"detail":"Paid orders cannot be cancelled"}

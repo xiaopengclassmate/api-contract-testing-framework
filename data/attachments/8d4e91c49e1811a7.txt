@@ -1,0 +1,5 @@
+GET http://127.0.0.1:44069/api/v1/orders/c0ec46d4-c367-478d-ae4b-36fa46336d5a
+status: 404
+elapsed: 6 ms
+
+{"detail":"Order not found"}
