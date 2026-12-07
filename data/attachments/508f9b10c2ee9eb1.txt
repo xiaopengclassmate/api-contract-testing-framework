@@ -1,5 +1,0 @@
-GET http://127.0.0.1:44069/api/v1/orders/e95754ee-0605-4a46-ad6e-eecdfec1aa59
-status: 200
-elapsed: 8 ms
-
-{"id":"e95754ee-0605-4a46-ad6e-eecdfec1aa59","customer_id":"customer-af6ff36a","status":"PENDING","total_amount":44.98,"currency":"USD","payment_reference":null,"created_at":"2026-11-30T10:52:36+00:00","updated_at":"2026-11-30T10:52:36+00:00","items":[{"sku":"SKU-001","quantity":2,"unit_price":19.99,"subtotal":39.98},{"sku":"SKU-002","quantity":1,"unit_price":5.0,"subtotal":5.0}]}

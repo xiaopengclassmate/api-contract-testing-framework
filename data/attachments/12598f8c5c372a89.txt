@@ -1,0 +1,5 @@
+POST http://127.0.0.1:37193/api/v1/orders/f89d9b42-5445-429f-b981-26dd09ac066a/cancel
+status: 200
+elapsed: 10 ms
+
+{"id":"f89d9b42-5445-429f-b981-26dd09ac066a","customer_id":"property-8070c135","status":"CANCELLED","total_amount":14804.39,"currency":"USD","payment_reference":null,"created_at":"2026-12-07T10:50:22+00:00","updated_at":"2026-12-07T10:50:22+00:00","items":[{"sku":"112920ed-7ec9-d925-e64d-107bd6fad653","quantity":23,"unit_price":499.74,"subtotal":11494.02},{"sku":"d0de8e27-de91-908b-cc82-c98b85546eb6","quantity":82,"unit_price":38.27,"subtotal":3138.14},{"sku":"4fea6b8a-da1a-9a8d-5b36-b4564785b17d","quantity":14,"unit_price":0.21,"subtotal":2.94},{"sku":"6ebe2e9c-3dc6-802c-32df-2ff3ec4eb0d9","quantity":19,"unit_price":8.91,"subtotal":169.29}]}

@@ -1,5 +1,0 @@
-POST http://127.0.0.1:44069/api/v1/orders/dd8fdbe2-e7ba-4c34-91a1-122a82054403/pay
-status: 502
-elapsed: 10 ms
-
-{"detail":"Payment gateway error: gateway returned no payment reference"}

@@ -1,0 +1,5 @@
+POST http://127.0.0.1:37193/api/v1/orders/97abc8d9-fd45-4bfe-9f15-064acd94a97b/cancel
+status: 404
+elapsed: 7 ms
+
+{"detail":"Order not found"}

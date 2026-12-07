@@ -1,0 +1,4 @@
+DELETE http://127.0.0.1:37193/api/v1/orders/aad981c2-233e-498f-bab3-19ec07cb4d3c
+status: 204
+elapsed: 23 ms
+

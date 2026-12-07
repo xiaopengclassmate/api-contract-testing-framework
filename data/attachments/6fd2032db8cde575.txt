@@ -1,0 +1,5 @@
+POST http://127.0.0.1:37193/api/v1/orders/098adef3-ba6e-44ca-b604-4b028d127bc1/pay
+status: 502
+elapsed: 11 ms
+
+{"detail":"Payment gateway error: gateway returned non-JSON response"}

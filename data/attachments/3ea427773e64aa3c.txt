@@ -1,5 +1,0 @@
-POST http://127.0.0.1:44069/api/v1/orders/6f76785a-fd81-4a6d-a0ae-7c5285118dd7/pay
-status: 502
-elapsed: 10 ms
-
-{"detail":"Payment gateway error: gateway returned non-JSON response"}

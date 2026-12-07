@@ -1,0 +1,5 @@
+POST http://127.0.0.1:37193/api/v1/orders
+status: 201
+elapsed: 12 ms
+
+{"id":"f15e8d46-5d33-485e-be13-bcea39413ab6","customer_id":"property-3c9754df","status":"PENDING","total_amount":0.48,"currency":"USD","payment_reference":null,"created_at":"2026-12-07T10:50:21+00:00","updated_at":"2026-12-07T10:50:21+00:00","items":[{"sku":"e3e70682-c209-4cac-629f-6fbed82c07cd","quantity":2,"unit_price":0.03,"subtotal":0.06},{"sku":"f728b4fa-4248-5e3a-0a5d-2f346baa9455","quantity":6,"unit_price":0.07,"subtotal":0.42}]}
