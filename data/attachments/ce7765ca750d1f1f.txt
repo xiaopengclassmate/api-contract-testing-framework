@@ -1,0 +1,5 @@
+GET http://127.0.0.1:34683/api/v1/orders
+status: 200
+elapsed: 4 ms
+
+{"items":[{"id":"c97a0eef-9bc2-4959-8321-aa0a73e5fc37","customer_id":"customer-c0be4e1d","status":"PENDING","total_amount":44.98,"currency":"USD","payment_reference":null,"created_at":"2026-12-14T16:41:40+00:00","updated_at":"2026-12-14T16:41:40+00:00","items":[{"sku":"SKU-001","quantity":2,"unit_price":19.99,"subtotal":39.98},{"sku":"SKU-002","quantity":1,"unit_price":5.0,"subtotal":5.0}]},{"id":"a5f097c0-71a5-41c6-af41-f2e40671caf0","customer_id":"customer-b1138024","status":"PENDING","total_amount":44.98,"currency":"USD","payment_reference":null,"created_at":"2026-12-14T16:41:40+00:00","updated_at":"2026-12-14T16:41:40+00:00","items":[{"sku":"SKU-001","quantity":2,"unit_price":19.99,"subtotal":39.98},{"sku":"SKU-002","quantity":1,"unit_price":5.0,"subtotal":5.0}]}],"total":3,"limit":2,"offset":0}

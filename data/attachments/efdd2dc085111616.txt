@@ -1,0 +1,5 @@
+POST http://127.0.0.1:34683/api/v1/orders/5504a27f-bc8e-4516-80b2-feb8b2084e3d/cancel
+status: 409
+elapsed: 3 ms
+
+{"detail":"Order is already cancelled"}

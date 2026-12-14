@@ -1,0 +1,5 @@
+POST http://127.0.0.1:34683/api/v1/orders/83c07426-870a-416c-8ea2-58af9190d8eb/pay
+status: 409
+elapsed: 3 ms
+
+{"detail":"Only pending orders can be paid"}

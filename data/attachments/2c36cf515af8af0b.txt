@@ -1,0 +1,5 @@
+POST http://127.0.0.1:34683/api/v1/orders/ba46ca9c-4ff1-4c85-9dc8-cd20b64e02b2/pay
+status: 502
+elapsed: 6 ms
+
+{"detail":"Payment gateway error: gateway returned HTTP 500"}

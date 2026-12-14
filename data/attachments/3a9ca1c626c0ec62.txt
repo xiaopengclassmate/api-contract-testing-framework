@@ -1,0 +1,5 @@
+POST http://127.0.0.1:34683/api/v1/orders
+status: 201
+elapsed: 11 ms
+
+{"id":"4bf83758-f29e-4b00-89ab-b232ed305d50","customer_id":"property-b97b7f65","status":"PENDING","total_amount":0.06,"currency":"USD","payment_reference":null,"created_at":"2026-12-14T16:41:42+00:00","updated_at":"2026-12-14T16:41:42+00:00","items":[{"sku":"e3e70682-c209-4cac-629f-6fbed82c07cd","quantity":2,"unit_price":0.03,"subtotal":0.06}]}

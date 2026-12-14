@@ -1,0 +1,5 @@
+POST http://127.0.0.1:34683/api/v1/auth/token
+status: 200
+elapsed: 5 ms
+
+{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc5NzI2NjUwMCwiZXhwIjoxNzk3MjcwMTAwfQ.3LOEeseYuaIvhCnDTr5cNHU8fmEgCPy5itSJ1QkS2HQ","token_type":"bearer","expires_in":3600}

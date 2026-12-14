@@ -1,0 +1,5 @@
+POST http://127.0.0.1:34683/api/v1/orders
+status: 201
+elapsed: 5 ms
+
+{"id":"993a06c6-a4b0-4d33-9c61-9dc92343469e","customer_id":"customer-def8e606","status":"PENDING","total_amount":0.3,"currency":"USD","payment_reference":null,"created_at":"2026-12-14T16:41:40+00:00","updated_at":"2026-12-14T16:41:40+00:00","items":[{"sku":"SKU-ROUND","quantity":3,"unit_price":0.1,"subtotal":0.3}]}

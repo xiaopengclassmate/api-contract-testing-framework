@@ -1,0 +1,5 @@
+DELETE http://127.0.0.1:34683/api/v1/orders/ff3c54a8-6c6c-459b-95e4-0aa45c6a03b8
+status: 409
+elapsed: 4 ms
+
+{"detail":"Paid orders cannot be deleted"}

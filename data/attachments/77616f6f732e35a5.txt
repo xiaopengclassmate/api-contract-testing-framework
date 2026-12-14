@@ -1,0 +1,5 @@
+POST http://127.0.0.1:34683/api/v1/orders/73447e7d-3779-4430-8606-44b75d26aa89/cancel
+status: 200
+elapsed: 5 ms
+
+{"id":"73447e7d-3779-4430-8606-44b75d26aa89","customer_id":"customer-51c4b5f3","status":"CANCELLED","total_amount":44.98,"currency":"USD","payment_reference":null,"created_at":"2026-12-14T16:41:41+00:00","updated_at":"2026-12-14T16:41:41+00:00","items":[{"sku":"SKU-001","quantity":2,"unit_price":19.99,"subtotal":39.98},{"sku":"SKU-002","quantity":1,"unit_price":5.0,"subtotal":5.0}]}

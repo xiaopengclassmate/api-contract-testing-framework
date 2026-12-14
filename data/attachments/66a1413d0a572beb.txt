@@ -1,0 +1,5 @@
+DELETE http://127.0.0.1:34683/api/v1/orders/a721ca35-5831-47e7-9c9a-d5e4bb902b6f
+status: 404
+elapsed: 3 ms
+
+{"detail":"Order not found"}

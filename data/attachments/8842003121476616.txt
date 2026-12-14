@@ -1,0 +1,5 @@
+POST http://127.0.0.1:34683/api/v1/orders/7e534dc7-2ca6-401a-92f0-a9d60562a4b8/pay
+status: 502
+elapsed: 6 ms
+
+{"detail":"Payment gateway error: gateway returned no payment reference"}
